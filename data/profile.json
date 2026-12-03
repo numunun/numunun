@@ -1,17 +1,17 @@
 {
  "user": "numunun",
- "today": "2026-12-02",
- "total": 255,
- "active_days": 68,
+ "today": "2026-12-03",
+ "total": 256,
+ "active_days": 69,
  "current_streak": {
-  "length": 62,
+  "length": 63,
   "start": "2026-10-01",
-  "end": "2026-12-01"
+  "end": "2026-12-02"
  },
  "longest_streak": {
-  "length": 62,
+  "length": 63,
   "start": "2026-10-01",
-  "end": "2026-12-01"
+  "end": "2026-12-02"
  },
  "best_day": {
   "date": "2026-10-10",
@@ -1889,6 +1889,11 @@
   },
   {
    "date": "2026-12-02",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-03",
    "count": 0,
    "level": 0
   }
