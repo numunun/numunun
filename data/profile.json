@@ -1,7 +1,7 @@
 {
  "user": "numunun",
  "today": "2026-12-28",
- "total": 312,
+ "total": 313,
  "active_days": 92,
  "current_streak": {
   "length": 88,
@@ -1874,8 +1874,13 @@
   },
   {
    "date": "2026-12-27",
-   "count": 2,
+   "count": 3,
    "level": 1
+  },
+  {
+   "date": "2026-12-28",
+   "count": 0,
+   "level": 0
   }
  ]
 }
