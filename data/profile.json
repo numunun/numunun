@@ -1,7 +1,7 @@
 {
  "user": "numunun",
  "today": "2027-01-02",
- "total": 651,
+ "total": 652,
  "active_days": 118,
  "current_streak": {
   "length": 94,
@@ -20,27 +20,35 @@
  "languages": [
   {
    "name": "Kotlin",
-   "percent": 40.5
+   "percent": 34.2
   },
   {
    "name": "Java",
-   "percent": 36.9
+   "percent": 29.9
   },
   {
    "name": "HTML",
-   "percent": 15.5
+   "percent": 17.7
+  },
+  {
+   "name": "Go",
+   "percent": 9.6
   },
   {
    "name": "C",
-   "percent": 4.6
+   "percent": 3.4
+  },
+  {
+   "name": "Python",
+   "percent": 2.5
   },
   {
    "name": "Swift",
-   "percent": 2.2
+   "percent": 1.6
   },
   {
    "name": "Shell",
-   "percent": 0.4
+   "percent": 0.9
   },
   {
    "name": "GLSL",
@@ -1899,7 +1907,7 @@
   },
   {
    "date": "2027-01-01",
-   "count": 2,
+   "count": 3,
    "level": 1
   }
  ]
